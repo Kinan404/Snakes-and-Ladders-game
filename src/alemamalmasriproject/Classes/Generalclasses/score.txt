@@ -1,0 +1,16 @@
+Ahmad, leve11, 50
+kinan, leve11, 90
+Ahmad, leve11, 45
+Ahmad, leve11, 35
+Ahmad, leve11, 90
+kinan, leve12, 45
+Ahmad, leve11, 70
+kinan, leve12, 90
+Ahmad, leve11, 85
+koni96, leve11, 25
+koni96, leve12, 0
+Memdouh, leve11, 140
+Memdouh, leve12, 10
+
+Bernahoca, leve11, 40
+Bernahoca, leve12, 150
